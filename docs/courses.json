@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T15:05:51.323096+00:00",
+  "generatedAt": "2026-12-17T16:31:27.519174+00:00",
   "sourcePolicy": "Permitted public catalogs, RSS/sitemaps, and robots.txt-compliant Indian institute pages; missing fields are null.",
   "locations": [
     "All Locations",
@@ -116,9 +116,7 @@
       "durationWeeks": null,
       "durationLabel": null,
       "description": "FITA is a leading Training and Placement company managed by IT veterans with more than a decade of experience in leading MNC companies. We are spread across cities like Chennai, Bangalore, Madurai, and Coimbatore.",
-      "syllabus": [
-        "Topics Targeting"
-      ],
+      "syllabus": [],
       "certificationDetails": "Certificate / completion credential mentioned on official course page",
       "placementAssistance": "AVAILABLE",
       "placementDetails": "Placement support / assistance mentioned on official course page",
@@ -544,7 +542,7 @@
       "placementDetails": "Placement support / assistance mentioned on official course page",
       "contact": {
         "address": "2nd Floor, Durga Bhavani Plaza, Satyam Theatre Road, Ameerpet, Hyderabad, Telangana, 500016",
-        "phone": "+91 8179191999",
+        "phone": "+918179191999",
         "email": "info@nareshit.com",
         "officialUrl": "https://nareshit.com"
       },
@@ -578,7 +576,7 @@
       "placementDetails": "Placement support / assistance mentioned on official course page",
       "contact": {
         "address": "2nd Floor, Durga Bhavani Plaza, Satyam Theatre Road, Ameerpet, Hyderabad, Telangana, 500016",
-        "phone": "+91 8179191999",
+        "phone": "+918179191999",
         "email": "info@nareshit.com",
         "officialUrl": "https://nareshit.com"
       },
@@ -613,7 +611,7 @@
       "placementDetails": "Placement support / assistance mentioned on official course page",
       "contact": {
         "address": "2nd Floor, Durga Bhavani Plaza, Satyam Theatre Road, Ameerpet, Hyderabad, Telangana, 500016",
-        "phone": "+91 8179191999",
+        "phone": "+918179191999",
         "email": "info@nareshit.com",
         "officialUrl": "https://nareshit.com"
       },
@@ -646,7 +644,7 @@
       "placementDetails": "Placement support / assistance mentioned on official course page",
       "contact": {
         "address": "2nd Floor, Durga Bhavani Plaza, Satyam Theatre Road, Ameerpet, Hyderabad, Telangana, 500016",
-        "phone": "+91 8179191999",
+        "phone": "+918179191999",
         "email": "info@nareshit.com",
         "officialUrl": "https://nareshit.com"
       },
@@ -663,7 +661,7 @@
       "title": "Full Stack Python and Gen AI Placement Assistance Program",
       "instituteName": "Naresh i Technologies (NareshIT)",
       "platformName": "Institute Website",
-      "category": "ARTIFICIAL_INTELLIGENCE",
+      "category": "PROGRAMMING",
       "location": "Hyderabad",
       "learningMode": "HYBRID",
       "feeAmountInr": 35000,
@@ -679,7 +677,7 @@
       "placementDetails": "Placement support / assistance mentioned on official course page",
       "contact": {
         "address": "2nd Floor, Durga Bhavani Plaza, Satyam Theatre Road, Ameerpet, Hyderabad, Telangana, 500016",
-        "phone": "+91 8179191999",
+        "phone": "+918179191999",
         "email": "info@nareshit.com",
         "officialUrl": "https://nareshit.com"
       },
@@ -712,7 +710,7 @@
       "placementDetails": "Placement support / assistance mentioned on official course page",
       "contact": {
         "address": "2nd Floor, Durga Bhavani Plaza, Satyam Theatre Road, Ameerpet, Hyderabad, Telangana, 500016",
-        "phone": "+91 8179191999",
+        "phone": "+918179191999",
         "email": "info@nareshit.com",
         "officialUrl": "https://nareshit.com"
       },
@@ -745,7 +743,7 @@
       "placementDetails": "Placement support / assistance mentioned on official course page",
       "contact": {
         "address": "2nd Floor, Durga Bhavani Plaza, Satyam Theatre Road, Ameerpet, Hyderabad, Telangana, 500016",
-        "phone": "+91 8179191999",
+        "phone": "+918179191999",
         "email": "info@nareshit.com",
         "officialUrl": "https://nareshit.com"
       },
@@ -779,7 +777,7 @@
       "placementDetails": "Placement support / assistance mentioned on official course page",
       "contact": {
         "address": "2nd Floor, Durga Bhavani Plaza, Satyam Theatre Road, Ameerpet, Hyderabad, Telangana, 500016",
-        "phone": "+91 8179191999",
+        "phone": "+918179191999",
         "email": "info@nareshit.com",
         "officialUrl": "https://nareshit.com"
       },
@@ -916,6 +914,68 @@
       "isFeatured": false
     },
     {
+      "id": "ethans-pune-5a219756",
+      "title": "DevOps Training in Hyderabad",
+      "instituteName": "Ethan's Tech",
+      "platformName": "Institute Website",
+      "category": "CLOUD_COMPUTING",
+      "location": "Hyderabad",
+      "learningMode": "HYBRID",
+      "feeAmountInr": null,
+      "currency": "INR",
+      "durationWeeks": 24,
+      "durationLabel": "6 months",
+      "description": "Admission Open For New batch DevOps Training in Hyderabad In Association with: Certification aligned to: Advanced Certification Training Program by Ethan’s. 03 Months technical training program with hybrid classes (online + offline), ideal for learners looking for DevOps training or DevOps classes in Hyderabad. Suitable for college students, graduates, postgraduates, candidates with a career gap, and early professionals. Start from scratch – no prior experience needed, all prerequisites will be covered. Next-Gen curriculum designed for modern CI/CD, cloud automation, and DevOps workflows in the era of AI-driven engineering. Download syllabus Talk to advisor Check Fees Next Batch 03 Months Course Duration Hybrid Online + Offline 5 LPA Avg Package Devops Training in Hyderabad Devops Training in Hyderabad Ethans Tech’s DevOps Program is a methodology that merges the processes of Software Development (Dev) and Information Technology Operations (Ops) in order to expedite the system development life cycle and ensure consistent delivery of high-quality software. Essentially, DevOps embodies a culture of accomplishment, where the focus is on continuous improvement as opposed to a specific endpoint. Lectures: 24-28 | Duration: 80-90 hours | Training Mode: Classroom & Online Register to confirm your seat. Limited seats are available. ENROLL NOW DOWNLOAD CURRICULUM Guest Lectures by IIT professors Ethan’s Tech Career Track IIT Approved Mentors Advance Curriculum Certified DevOps Training Location Unlock 20,000+ Worth of Premium Bonuses 100% FREE! Join Any Data/Al Mentorship Program Today and Get Exclusive Learning Perks at Zero Cost! Bonus1 Linux Operating System Worth 7,000/- Bonus2 Amazon Web Services – 1 Worth 6,000/- Bonus3 Amazon Web Services – 2 Worth 7,000/- Master the Best Tech Tools About the Course Certified DevOps Training in Hyderabad What do you mean by DevOps Training at Ethans Tech – Most Promising Course DevOps is a buzzword in recent times and a lot of people and organizations are using it frequently. There’s no single right answer for the question,’What is DevOps? and what it offers’. It’s all about perception, experience and understanding of the culture of the organizations and how it fits in the current era. DevOps classes in Hyderabad provides you in-depth knowledge of various major and minor DevOps tools including Git, Mavens, Chef, AWS, Ansible, Jenkins, Grafana, Docker, Kubernetes, Puppet & Terraform. It’s endorsed in a precise way, that helps one in becoming a certified practitioner through best practices in Continuous Development, Continuous Testing, Configuration Management and Continuous Integration, and finally, continuous monitoring of software throughout its development life cycle. What are Benefits of DevOps ? Ensure faster deployment: Faster and more frequent delivery of updates and functions will not only fulfill the clients however may also assist your organization takes a corporation to stand in a competitive market. Stabilize work environment: Do you realize that the anxiety concerned in the release of recent functions and fixes or updates can topple the stability of your workspace and reduce the overall productivity? Improve your work environment with a steady and well-balanced approach of operation with DevOps practice. Enormous Improvement in Product Quality: Collaboration among development and operation teams and frequent capturing of user feedback leads to considerable development in the quality of the product. Automation in repetitive tasks leaves extra room for innovation: DevOps has more advantages while as compared to the traditional version because it allows in detecting and correcting issues fast and efficiently. As the issues are again and again examined via automation, the team receives more time in framing new ideas. Transparency results in excessive productivity: With the removal of the silo(ing) and promoting collaboration, this method permits for smooth communication between the various team members, making them extra targeted in their specialized field. Therefore, incorporating DevOps practices has also caused an upsurge in productivity and efficiency among the employees of a company. Why to Learn DevOps at Ethans Tech – Most Promising Team As per the study, the adoption rate increased significantly from 2015 – 2020. 2015 – 66% of organizations were adopting DevOps, 19% weren’t adopting DevOps and 15% were undecided. 2016 – 74% of organizations were adopting DevOps, 16% weren’t adopting DevOps and 10% were undecided. 2019 – 82% of organizations were adopting DevOps, 8% weren’t adopting DevOps and 10% were undecided. Team at Ethans Tech is talented DevOps SME deliver DevOps Training in Hyderabad since 2015, our strong DevOps skills given 14000+ DevOps engineers to Hyderabad market. What are the Top 5 Reasons to Learn DevOps at Ethans Tech – Most Promising Gateway of Success In a nutshell, there are top five reasons why the industry has been speedy to adopt DevOps principles: 1. Shorter Development Cycles, Faster Innovation – When development and operations teams are in separate silos, it’s usually difficult to tell if an application is ready for operations. When development teams simply turn over an application, the operations cycle times are extended inessential. With an integrated development and operations team, applications are ready for use much more rapidly. This is mandatory, as companies succeed based on their ability to innovate speedily than their competitors do. In fact, Kevin Murphy from Red Hat estimates that shorter development cycles translate to bringing an application to market 60 percent faster than with traditional approaches. 2. Reduced deployment failures, Rollbacks and Time to Recover – Teams experience deployment failures due to programming deficiency. The shorter development cycles with DevOps encourage more frequent code releases. This, in turn, makes it quite easy to make out code defects. Hence, teams can reduce the number of deployment failures using agile programming norms that call for collaboration and modular programming. Rollbacks are equally easier to manage because, when necessary, only some modules are affected. Time to recover is a very important issue, as some non-performance has to be anticipated. But, recovery is much quicker when the development and operations teams have been working together, exchanging ideas and accounting for both teams’ challenges during development. 3. Improved Communication and Collaboration – DevOps refine the software development culture. Combined teams are happier and more productive. The culture becomes focused on performance rather than individual goals. When the teams trust each other, they can ... Read more",
+      "syllabus": [],
+      "certificationDetails": "Certificate / completion credential mentioned on official course page",
+      "placementAssistance": "AVAILABLE",
+      "placementDetails": "Placement support / assistance mentioned on official course page",
+      "contact": {
+        "address": null,
+        "phone": "+919513392223",
+        "email": "training@ethans.co.in",
+        "officialUrl": "https://www.ethans.co.in"
+      },
+      "sourceUrl": "https://ethans.co.in/course/devops-in-hyderabad/",
+      "lastVerifiedDate": "2026-12-17",
+      "verificationStatus": "VERIFIED",
+      "googlePlaceId": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ethan%27s+Tech+Hyderabad",
+      "verifiedRating": null,
+      "isFeatured": false
+    },
+    {
+      "id": "ethans-pune-a7679b52",
+      "title": "Azure DevOps Classes in Pune",
+      "instituteName": "Ethan's Tech",
+      "platformName": "Institute Website",
+      "category": "CLOUD_COMPUTING",
+      "location": "Pune",
+      "learningMode": "HYBRID",
+      "feeAmountInr": null,
+      "currency": "INR",
+      "durationWeeks": 24,
+      "durationLabel": "6 months",
+      "description": "Join Ethan's Azure Classes in Pune to work on becoming an expert in CI/CD pipeline. Azure DevOps Training | Get a Personal Learning Manager. Flexible Batch Timings. Instructor-led and classroom training.",
+      "syllabus": [],
+      "certificationDetails": "Certificate / completion credential mentioned on official course page",
+      "placementAssistance": "AVAILABLE",
+      "placementDetails": "Placement support / assistance mentioned on official course page",
+      "contact": {
+        "address": null,
+        "phone": "+919513392223",
+        "email": "training@ethans.co.in",
+        "officialUrl": "https://www.ethans.co.in"
+      },
+      "sourceUrl": "https://ethans.co.in/course/azure-devops-classes-in-pune/",
+      "lastVerifiedDate": "2026-12-17",
+      "verificationStatus": "VERIFIED",
+      "googlePlaceId": null,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ethan%27s+Tech+Pune",
+      "verifiedRating": null,
+      "isFeatured": false
+    },
+    {
       "id": "ethans-pune-c86ac598",
       "title": "AWS Classes in Hyderabad",
       "instituteName": "Ethan's Tech",
@@ -927,7 +987,7 @@
       "currency": "INR",
       "durationWeeks": 24,
       "durationLabel": "6 months",
-      "description": "Technical AWS training program with hybrid classes (online + offline) for learners looking for AWS training in Hyderabad or Pune, covering AWS services, CLI automation, CloudFormation, and solution architect certification readiness.",
+      "description": "Admission Open For New batch AWS Classes in Hyderabad In Association with: Certification aligned to: Advanced Certification Training Program by Ethan’s. 03 Months technical training program with hybrid classes (online + offline), ideal for learners looking for AWS training in Pune or AWS classes in Hyderabad. Suitable for college students, graduates, postgraduates, candidates with a career gap, and early professionals. Start from scratch – no prior experience needed, all prerequisites will be covered. Next-Gen curriculum designed for the cloud-first era of DevOps, AI, automation, and scalable architectures. Download syllabus Talk to advisor Check Fees Next Batch 03 Months Course Duration Hybrid Online + Offline 5 LPA Avg Package AWS Classes in Hyderabad AWS Classes in Hyderabad In 2016, Ethans launched the Cloud Capability Building Program, anticipating the future demand for cloud adoption skills in the IT industry. We started offering an AWS training program in Hyderabad, which has become a necessity in job openings across domains, industries, and functional areas. Our AWS curriculum is designed by experienced industry experts to meet the market requirements, as AWS currently holds 70% of the global cloud computing market share. Many leading organizations, including Netflix, Kellogg’s, Adobe, and Airbnb, rely on AWS as their backbone. With AWS being the leading player in cloud services, companies of all sizes are adopting it. Lectures: 16-20 | Duration: 50-60 hours | Training Mode: Classroom & Online Register to confirm your seat. Limited seats are available. ENROLL NOW DOWNLOAD CURRICULUM Guest Lectures by IIT professors Ethan’s Tech Career Track IIT Approved Mentors Advance Curriculum AWS Training Location Unlock 20,000+ Worth of Premium Bonuses 100% FREE! Join Any Data/Al Mentorship Program Today and Get Exclusive Learning Perks at Zero Cost! Bonus1 Linux Operating System Worth 7,000/- Bonus2 Amazon Web Services – 1 Worth 6,000/- Bonus3 Amazon Web Services – 2 Worth 7,000/- Master the Best Tech Tools About the Course AWS Classes in Hyderabad Learn from Experts Ethans Tech, designed the AWS training program in a very unique and promising way to meet the end goal of the audience. Be it for role change, domain change, better compensation, better organizations, international opportunities or self-skill development, the program helps meet the purpose with varieties of use case driven sessions. Our trainer, working on multiple complex real-time projects, brings in various project based use cases at AWS classes in Hyderabad and we can learn AWS services by implementing those use cases live. Overall the experience you get is equivalent to real-time project experience. Moreover, it gets powered by automations done using CLI, Cloud formation and Boto3 Scripts. At the end, you would realize the certifications become just a matter of practicing a few sample questions and revising classroom session notes. Knowledge at Ethans Tech, is imparted by the industry practitioners who trains you to leverage AWS services and make the infrastructure scalable and highly reliable. Our curriculum is aligned to AWS Cloud Solution Architect Certification Program. What are the Reasons to Learn AWS? Customization: AWS platform permits its users a high level of customization to fulfill the requirements of individual businesses. Customization options, including customer-defined tagging, allow users to easily monitor and manage specific resources. AWS tags can be utilized for cost tracking, security, and automation as well. Flexibility & Scalability: From the beginning, Amazon has emphasized scalability. AWS services are always flexible according to your needs, and you can auto-scale them as required. Businesses do not have to deal with the limitations of physical computing infrastructure and can access servers and storage on demand. Scalability allows automatic growth or reduction of resource capacity based on requirements, while flexibility enables organizations to scale up or down as needed. You can start and stop any service at any time. Application Programming Interface (API): AWS APIs are available in various programming languages, allowing you to manage your infrastructure programmatically. Third-party services like CloudRanger, Quintly, and Tango Card help you launch new instances, take backups, and leverage all-time and cost-saving features of AWS. For example, CloudRanger provides visual representation to understand your cloud environment, while Quintly offers social media analytics for brands on a single dashboard. Security: Security has always been a major concern for organizations when selecting a service, and AWS understands this very well. AWS provides the highest level of data privacy and security to its customers, regardless of business size. Whether you run a small startup or a large enterprise, AWS offers comprehensive security with real-time insights on suspicious activity and capacity vulnerabilities. AWS ensures data privacy through physical security, fine-grained access, and data locality control. There is no additional cost for IAM (Identity and Access Management), which allows customers to control who is authenticated and authorized to use resources. PaaS Offering: AWS’s scalability extends to its managed services for data warehousing, backup, databases, transcoding, caching, application management, storage, and infrastructure management. This reduces the time and effort required to set up and manage infrastructure, ultimately lowering overall costs. Scheduling: Scheduling allows you to start and stop AWS services at predetermined times, such as specific hours, days, or events. For example, AWS allows you to schedule services like Elastic Compute Cloud (EC2) and Relational Database Service (RDS). You don’t need to run these services during weekends or off-hours, and third-party tools like CloudRanger eliminate the need for scripting. Why Choose Ethans Tech for AWS Course? Multiple Certifications in One Program:AWS Training in Hyderabad at Ethans Tech provides you with multiple certifications within a single training program. The targeted certifications included are: AWS Cloud Practitioner AWS Solutions Architect AWS Developer Associate This structured approach helps learners build strong foundational to advanced AWS skills aligned with industry demands. Hands-on Exposure by Industry Experts:The AWS course at Ethans Tech is carefully designed and delivered by industry experts from leading MNCs. After extensive brainstorming sessions and in-depth discussions, the curriculum has been structured to prepare learners for real-world IT projects. This practical, industry-oriented approach helps students gain confidence and kick-start their careers in cloud computing. Job Assistance Program:At Ethans Tech Hyderabad, we understand ... Read more",
       "syllabus": [],
       "certificationDetails": "Certificate / completion credential mentioned on official course page",
       "placementAssistance": "AVAILABLE",
@@ -947,8 +1007,8 @@
       "isFeatured": false
     },
     {
-      "id": "ethans-pune-f241703f",
-      "title": "AWS Certified SysOps Course in Pune",
+      "id": "ethans-pune-0d85fbe3",
+      "title": "AZ400 DevOps Certification Course in Pune",
       "instituteName": "Ethan's Tech",
       "platformName": "Institute Website",
       "category": "CLOUD_COMPUTING",
@@ -958,7 +1018,7 @@
       "currency": "INR",
       "durationWeeks": 24,
       "durationLabel": "6 months",
-      "description": "Join our AWS Certified SysOps course in Pune for expert guidance and hands-on learning. Get ready to excel in AWS operations. Enroll now!",
+      "description": "Master AZ-400 DevOps Certification Course in Pune at Ethans Tech. Gain hands-on skills in DevOps, CI/CD, and Azure DevOps tools. Enroll now for expert training!",
       "syllabus": [],
       "certificationDetails": "Certificate / completion credential mentioned on official course page",
       "placementAssistance": "AVAILABLE",
@@ -969,7 +1029,7 @@
         "email": "training@ethans.co.in",
         "officialUrl": "https://www.ethans.co.in"
       },
-      "sourceUrl": "https://ethans.co.in/course/aws-certified-sysops-course-in-pune/",
+      "sourceUrl": "https://ethans.co.in/course/az400-devops-certification-course/",
       "lastVerifiedDate": "2026-12-17",
       "verificationStatus": "VERIFIED",
       "googlePlaceId": null,
@@ -978,73 +1038,11 @@
       "isFeatured": false
     },
     {
-      "id": "ethans-pune-2401358a",
-      "title": "Python Classes in Hyderabad",
-      "instituteName": "Ethan's Tech",
-      "platformName": "Institute Website",
-      "category": "PROGRAMMING",
-      "location": "Hyderabad",
-      "learningMode": "HYBRID",
-      "feeAmountInr": null,
-      "currency": "INR",
-      "durationWeeks": 24,
-      "durationLabel": "6 months",
-      "description": "Discover top Python classes in Hyderabad for comprehensive programming skills. Join now to unleash your coding potential!",
-      "syllabus": [],
-      "certificationDetails": "Certificate / completion credential mentioned on official course page",
-      "placementAssistance": "AVAILABLE",
-      "placementDetails": "Placement support / assistance mentioned on official course page",
-      "contact": {
-        "address": null,
-        "phone": "+919513392223",
-        "email": "training@ethans.co.in",
-        "officialUrl": "https://www.ethans.co.in"
-      },
-      "sourceUrl": "https://ethans.co.in/course/python-classes-in-hyderabad/",
-      "lastVerifiedDate": "2026-12-17",
-      "verificationStatus": "VERIFIED",
-      "googlePlaceId": null,
-      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ethan%27s+Tech+Hyderabad",
-      "verifiedRating": null,
-      "isFeatured": false
-    },
-    {
-      "id": "ethans-pune-252e41ab",
-      "title": "Certified Data Science Course in Hyderabad",
-      "instituteName": "Ethan's Tech",
-      "platformName": "Institute Website",
-      "category": "DATA_SCIENCE",
-      "location": "Hyderabad",
-      "learningMode": "HYBRID",
-      "feeAmountInr": null,
-      "currency": "INR",
-      "durationWeeks": 24,
-      "durationLabel": "6 months",
-      "description": "Explore top Data Science Institutes in Hyderabad offering comprehensive Data Science Courses. Gain practical skills and advance your career with expert training.",
-      "syllabus": [],
-      "certificationDetails": "Certificate / completion credential mentioned on official course page",
-      "placementAssistance": "AVAILABLE",
-      "placementDetails": "Placement support / assistance mentioned on official course page",
-      "contact": {
-        "address": null,
-        "phone": "+919513392223",
-        "email": "training@ethans.co.in",
-        "officialUrl": "https://www.ethans.co.in"
-      },
-      "sourceUrl": "https://ethans.co.in/course/data-science-course-in-hyderabad/",
-      "lastVerifiedDate": "2026-12-17",
-      "verificationStatus": "VERIFIED",
-      "googlePlaceId": null,
-      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ethan%27s+Tech+Hyderabad",
-      "verifiedRating": null,
-      "isFeatured": false
-    },
-    {
       "id": "cdac-india-92311355",
-      "title": "PG Certificate Programme in Advanced Computing (PGCP-AC)",
+      "title": "e-Brochure PG Certificate Programme in Advanced Computing (PGCP-AC)",
       "instituteName": "Centre for Development of Advanced Computing (C-DAC)",
       "platformName": "Institute Website",
-      "category": "PROGRAMMING",
+      "category": "CLOUD_COMPUTING",
       "location": "Pune",
       "learningMode": "OFFLINE",
       "feeAmountInr": null,
