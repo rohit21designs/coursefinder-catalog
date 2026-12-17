@@ -25,7 +25,7 @@ jobs:
 
       - name: Validate docs/courses.json & docs/crawl_report.json schema
         run: |
-          python3 -c "
+          python3 -c"
           import json
           data = json.load(open('docs/courses.json', encoding='utf-8'))
           courses = data.get('courses', [])
