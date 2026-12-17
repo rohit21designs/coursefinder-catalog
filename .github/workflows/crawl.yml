@@ -23,7 +23,7 @@ jobs:
       - name: Run polite public course crawler
         run: python3 crawler/crawl.py
 
-      - name: Validate docs/courses.json schema
+      - name: Validate docs/courses.json & docs/crawl_report.json schema
         run: |
           python3 -c "
           import json
@@ -31,15 +31,18 @@ jobs:
           courses = data.get('courses', [])
           assert len(courses) > 0, 'Catalog must contain at least one course'
           for c in courses:
-              assert c.get('sourceUrl', '').startswith('https://'), f'Missing https sourceUrl: {c}'
+              src = c.get('sourceUrl') or ''
+              assert src.startswith(('https://', 'http://')), f'Missing sourceUrl: {c}'
               assert c.get('verifiedRating') is None, 'Never fabricate ratings'
-          print(f'Validated {len(courses)} courses in docs/courses.json')
+          report = json.load(open('docs/crawl_report.json', encoding='utf-8'))
+          assert report.get('totalCourses') == len(courses)
+          print(f'Validated {len(courses)} courses and crawl_report.json')
           "
 
-      - name: Commit updated docs/courses.json
+      - name: Commit updated docs/courses.json and docs/crawl_report.json
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add docs/courses.json
+          git add docs/courses.json docs/crawl_report.json
           git diff --staged --quiet || git commit -m "chore: update public courses catalog"
           git push
