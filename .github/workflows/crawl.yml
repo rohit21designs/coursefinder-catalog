@@ -11,6 +11,7 @@ permissions:
 jobs:
   crawl-and-publish:
     runs-on: ubuntu-latest
+    timeout-minutes: 75
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -21,7 +22,7 @@ jobs:
           python-version: '3.12'
 
       - name: Run polite public course crawler
-        run: python3 crawler/crawl.py
+        run: python3 -u crawler/crawl.py
 
       - name: Validate docs/courses.json & docs/crawl_report.json schema
         run: |
