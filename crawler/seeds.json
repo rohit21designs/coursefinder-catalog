@@ -1,0 +1,94 @@
+{
+  "description": "Permitted public Indian training institutes with robots.txt-compliant sitemaps and public course pages.",
+  "institutes": [
+    {
+      "id": "fita-chennai",
+      "instituteName": "FITA Academy",
+      "baseUrl": "https://www.fita.in",
+      "sitemapUrls": [
+        "https://www.fita.in/sitemap_index.xml"
+      ],
+      "defaultCity": "Chennai",
+      "seedUrls": [
+        "https://www.fita.in/python-training-in-chennai/",
+        "https://www.fita.in/aws-training-in-chennai/",
+        "https://www.fita.in/data-science-course-in-chennai/",
+        "https://www.fita.in/digital-marketing-training-in-chennai/",
+        "https://www.fita.in/cyber-security-course-in-chennai/",
+        "https://www.fita.in/ui-ux-design-course-in-chennai/",
+        "https://www.fita.in/sap-training-in-bangalore/"
+      ]
+    },
+    {
+      "id": "besant-bengaluru",
+      "instituteName": "Besant Technologies",
+      "baseUrl": "https://www.besanttechnologies.com",
+      "sitemapUrls": [
+        "https://www.besanttechnologies.com/sitemap_index.xml"
+      ],
+      "defaultCity": "Bengaluru",
+      "seedUrls": [
+        "https://www.besanttechnologies.com/training-courses/python-training-institute-in-bangalore",
+        "https://www.besanttechnologies.com/training-courses/java-training-institute-in-bangalore",
+        "https://www.besanttechnologies.com/training-courses/aws-training-in-bangalore",
+        "https://www.besanttechnologies.com/training-courses/data-science-training-in-bangalore",
+        "https://www.besanttechnologies.com/training-courses/digital-marketing-training-in-bangalore"
+      ]
+    },
+    {
+      "id": "nareshit-hyderabad",
+      "instituteName": "Naresh i Technologies (NareshIT)",
+      "baseUrl": "https://nareshit.com",
+      "sitemapUrls": [
+        "https://nareshit.com/sitemap.xml"
+      ],
+      "defaultCity": "Hyderabad",
+      "seedUrls": [
+        "https://nareshit.com/courses/full-stack-java-online-training",
+        "https://nareshit.com/courses/full-stack-python-online-training",
+        "https://nareshit.com/courses/full-stack-data-science-ai-online-training",
+        "https://nareshit.com/courses/aws-online-training"
+      ]
+    },
+    {
+      "id": "ethans-pune",
+      "instituteName": "Ethan's Tech",
+      "baseUrl": "https://www.ethans.co.in",
+      "sitemapUrls": [
+        "https://www.ethans.co.in/sitemap_index.xml"
+      ],
+      "defaultCity": "Pune",
+      "seedUrls": [
+        "https://www.ethans.co.in/course/python-training-in-pune/",
+        "https://www.ethans.co.in/course/aws-training-in-pune/",
+        "https://www.ethans.co.in/course/data-science-training-in-pune/",
+        "https://www.ethans.co.in/course/java-training-in-pune/"
+      ]
+    },
+    {
+      "id": "trycatch-mumbai",
+      "instituteName": "TryCatch Classes",
+      "baseUrl": "https://www.trycatchclasses.com",
+      "sitemapUrls": [
+        "https://www.trycatchclasses.com/sitemap_index.xml"
+      ],
+      "defaultCity": "Mumbai",
+      "seedUrls": [
+        "https://www.trycatchclasses.com/python-training-in-mumbai/",
+        "https://www.trycatchclasses.com/java-training-in-mumbai/",
+        "https://www.trycatchclasses.com/digital-marketing-course-in-mumbai/",
+        "https://www.trycatchclasses.com/ui-ux-design-course-mumbai/"
+      ]
+    },
+    {
+      "id": "cdac-india",
+      "instituteName": "Centre for Development of Advanced Computing (C-DAC)",
+      "baseUrl": "https://www.cdac.in",
+      "sitemapUrls": [],
+      "defaultCity": "Pune",
+      "seedUrls": [
+        "https://www.cdac.in/index.aspx?id=DAC"
+      ]
+    }
+  ]
+}
